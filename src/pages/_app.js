@@ -1,5 +1,10 @@
-import "@/styles/globals.css";
+import { LocaleProvider } from '../context/LocaleContext'
+import '../styles/globals.css'
 
 export default function App({ Component, pageProps }) {
-  return <Component {...pageProps} />;
+  return (
+    <LocaleProvider>
+      <Component {...pageProps} />
+    </LocaleProvider>
+  )
 }
